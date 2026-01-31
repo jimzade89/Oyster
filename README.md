@@ -1,2 +1,0 @@
-# Oyster
-Counting Oyster
